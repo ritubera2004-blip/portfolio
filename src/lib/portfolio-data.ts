@@ -239,6 +239,27 @@ export const CERTIFICATIONS = [
   },
 ];
 
+/**
+ * Certificate photo gallery — real certificate images displayed as
+ * clickable tiles that open a full-screen lightbox.
+ *
+ * To add a certificate photo:
+ *   1. Drop the image into public/certificates/ (e.g. cert-marketing.jpg)
+ *   2. Add an entry below: { title, issuer, image: "/certificates/cert-marketing.jpg" }
+ * The gallery + lightbox pick it up automatically.
+ */
+export const CERTIFICATE_PHOTOS: {
+  title: string;
+  issuer: string;
+  image: string;
+}[] = [
+  // {
+  //   title: "Course Name Here",
+  //   issuer: "Issuer Name",
+  //   image: "/certificates/cert-example.jpg",
+  // },
+];
+
 export const CAREER = {
   roles: [
     {
