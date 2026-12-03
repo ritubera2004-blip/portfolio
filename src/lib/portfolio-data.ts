@@ -245,19 +245,87 @@ export const CERTIFICATIONS = [
  *
  * To add a certificate photo:
  *   1. Drop the image into public/certificates/ (e.g. cert-marketing.jpg)
- *   2. Add an entry below: { title, issuer, image: "/certificates/cert-marketing.jpg" }
+ *   2. Add an entry below: { title, issuer, image, pdf }
  * The gallery + lightbox pick it up automatically.
  */
 export const CERTIFICATE_PHOTOS: {
   title: string;
   issuer: string;
   image: string;
+  pdf?: string;
 }[] = [
-  // {
-  //   title: "Course Name Here",
-  //   issuer: "Issuer Name",
-  //   image: "/certificates/cert-example.jpg",
-  // },
+  {
+    title: "Entrepreneurship & Innovation",
+    issuer: "Ernst & Young Associates LLP",
+    image: "/certificates/cert-entrepreneurship-innovation.jpg",
+    pdf: "/certificates/cert-entrepreneurship-innovation.pdf",
+  },
+  {
+    title: "Design Thinking & UX/UI Fundamentals",
+    issuer: "Ernst & Young Associates LLP",
+    image: "/certificates/cert-design-thinking-ux-ui.jpg",
+    pdf: "/certificates/cert-design-thinking-ux-ui.pdf",
+  },
+  {
+    title: "Prompt Engineering for Study and Work",
+    issuer: "Ernst & Young Associates LLP",
+    image: "/certificates/cert-prompt-engineering.jpg",
+    pdf: "/certificates/cert-prompt-engineering.pdf",
+  },
+  {
+    title: "Agentic AI",
+    issuer: "Ernst & Young Associates LLP",
+    image: "/certificates/cert-agentic-ai.jpg",
+    pdf: "/certificates/cert-agentic-ai.pdf",
+  },
+  {
+    title: "AI in Creativity",
+    issuer: "Ernst & Young Associates LLP",
+    image: "/certificates/cert-ai-creativity.jpg",
+    pdf: "/certificates/cert-ai-creativity.pdf",
+  },
+  {
+    title: "AI for Productivity",
+    issuer: "Ernst & Young Associates LLP",
+    image: "/certificates/cert-ai-for-productivity.jpg",
+    pdf: "/certificates/cert-ai-for-productivity.pdf",
+  },
+  {
+    title: "AI Literacy Essentials",
+    issuer: "Ernst & Young Associates LLP",
+    image: "/certificates/cert-ai-literacy-essentials.jpg",
+    pdf: "/certificates/cert-ai-literacy-essentials.pdf",
+  },
+  {
+    title: "AI in Spreadsheets",
+    issuer: "Ernst & Young Associates LLP",
+    image: "/certificates/cert-ai-in-spreadsheets.jpg",
+    pdf: "/certificates/cert-ai-in-spreadsheets.pdf",
+  },
+  {
+    title: "AI Powered Cybersecurity",
+    issuer: "Ernst & Young Associates LLP",
+    image: "/certificates/cert-ai-powered-cybersecurity.jpg",
+    pdf: "/certificates/cert-ai-powered-cybersecurity.pdf",
+  },
+  {
+    title: "Information & Media Literacy",
+    issuer: "Ernst & Young Associates LLP",
+    image: "/certificates/cert-information-media-literacy.jpg",
+    pdf: "/certificates/cert-information-media-literacy.pdf",
+  },
+  {
+    title: "Statistics Foundations 3: Using Data Sets",
+    issuer: "LinkedIn Learning",
+    image: "/certificates/cert-statistics-foundations-3.jpg",
+    pdf: "/certificates/cert-statistics-foundations-3.pdf",
+  },
+  {
+    title: "Statistics Foundations 4: Advanced Topics",
+    issuer: "LinkedIn Learning",
+    image: "/certificates/cert-statistics-foundations-4.jpg",
+    pdf: "/certificates/cert-statistics-foundations-4.pdf",
+  },
 ];
 
 export const CAREER = {

@@ -13,7 +13,7 @@ import {
   DialogTitle,
 } from "@/components/ui/dialog";
 
-type ActiveCert = { title: string; issuer: string; image: string };
+type ActiveCert = { title: string; issuer: string; image: string; pdf?: string };
 
 export function Certifications() {
   const [active, setActive] = useState<ActiveCert | null>(null);
@@ -36,7 +36,7 @@ export function Certifications() {
               </span>
             </>
           }
-          description="LinkedIn Learning certificates reflecting focused, self-directed development alongside my MBA coursework. Click any certificate photo to view it full-screen."
+          description="Verified certificates from Ernst & Young (EY) and LinkedIn Learning — spanning entrepreneurship, design thinking, applied AI, media literacy and quantitative analytics. Click any certificate to view it full-screen."
         />
 
         {/* LinkedIn certificate cards (verified links) */}
@@ -182,13 +182,26 @@ export function Certifications() {
                 alt={`${active.title} — ${active.issuer} certificate`}
                 className="max-h-[80vh] w-full rounded-lg object-contain"
               />
-              <div className="mt-3 px-2 pb-1">
-                <span className="eyebrow text-[#d8c194]/80">
-                  {active.issuer}
-                </span>
-                <p className="mt-1 font-serif text-lg text-[#f7f2e8]">
-                  {active.title}
-                </p>
+              <div className="mt-3 flex items-end justify-between gap-4 px-2 pb-1">
+                <div>
+                  <span className="eyebrow text-[#d8c194]/80">
+                    {active.issuer}
+                  </span>
+                  <p className="mt-1 font-serif text-lg text-[#f7f2e8]">
+                    {active.title}
+                  </p>
+                </div>
+                {active.pdf && (
+                  <a
+                    href={asset(active.pdf)}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="group inline-flex shrink-0 items-center gap-2 rounded-full border border-[#c2a36b]/50 px-4 py-2 text-xs font-medium text-[#d8c194] transition-colors hover:bg-[#c2a36b] hover:text-[#100f0d]"
+                  >
+                    View PDF
+                    <ExternalLink className="h-3.5 w-3.5 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
+                  </a>
+                )}
               </div>
             </div>
           )}
