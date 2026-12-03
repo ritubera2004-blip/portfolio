@@ -68,7 +68,7 @@ export function Silvat() {
         <div className="grid grid-cols-1 gap-10 lg:grid-cols-12 lg:gap-16">
           <div className="lg:col-span-7">
             <SectionHeading
-              index="03"
+              index="04"
               eyebrow="Featured Project · Case Study"
               title={
                 <>

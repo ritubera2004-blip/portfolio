@@ -96,7 +96,7 @@ export function Contact() {
       <div className="mx-auto max-w-7xl px-6 sm:px-10 lg:px-16">
         <SectionHeading
           dark
-          index="08"
+          index="09"
           eyebrow="Contact"
           title={
             <>

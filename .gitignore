@@ -60,3 +60,6 @@ image-gen.log
 verify-*.png
 local-*
 prompt
+
+# downloaded Drive source files (processed into public/)
+/drive-stash/

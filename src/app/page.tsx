@@ -3,6 +3,7 @@ import { Navbar } from "@/components/portfolio/navbar";
 import { Hero } from "@/components/portfolio/hero";
 import { About } from "@/components/portfolio/about";
 import { Education } from "@/components/portfolio/education";
+import { AcademicWork } from "@/components/portfolio/academic-work";
 import { Silvat } from "@/components/portfolio/silvat";
 import { Skills } from "@/components/portfolio/skills";
 import { Certifications } from "@/components/portfolio/certifications";
@@ -22,6 +23,7 @@ export default function Home() {
         <Hero />
         <About />
         <Education />
+        <AcademicWork />
         <Silvat />
         <Skills />
         <Certifications />

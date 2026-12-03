@@ -29,6 +29,7 @@ export const NAV_LINKS = [
   { label: "Home", href: "#home" },
   { label: "About", href: "#about" },
   { label: "Education", href: "#education" },
+  { label: "Academic Work", href: "#academic" },
   { label: "Projects", href: "#projects" },
   { label: "Skills", href: "#skills" },
   { label: "Certifications", href: "#certifications" },
@@ -97,6 +98,37 @@ export const EDUCATION = [
       "Presentation Skills",
     ],
     note: "An English foundation that sharpens how I write, present and craft brand narratives — the human side of marketing.",
+  },
+];
+
+export const ACADEMIC_WORK = [
+  {
+    code: "FINM542",
+    subject: "Corporate Finance — I",
+    title: "Annual Report Analysis & Cost of Capital — Siemens Energy India Limited",
+    context: "Unit IV · Cost of Capital analysis of a listed company's annual report.",
+    file: "/research/finm542-corporate-finance.pdf",
+  },
+  {
+    code: "HRMM504",
+    subject: "Human Resource Management",
+    title: "Human Resources Report — Shree Hari Textile",
+    context: "Continuous Assessment · HR analysis of a textile firm.",
+    file: "/research/hrmm504-human-resources.pdf",
+  },
+  {
+    code: "OPS",
+    subject: "Operations Management",
+    title: "Live Project Report — Shree Hari Textile",
+    context: "Operations Live Project · process & operations analysis.",
+    file: "/research/operations-live-project.pdf",
+  },
+  {
+    code: "QTTM",
+    subject: "Quantitative Techniques",
+    title: "Growth of Digital Payments in India",
+    context: "Class Assessment · data-driven study on digital payment adoption.",
+    file: "/research/qttm-digital-payments.pdf",
   },
 ];
 

@@ -32,7 +32,7 @@ export function Personality() {
     <section className="relative bg-[#f7f2e8] py-24 sm:py-32">
       <div className="mx-auto max-w-7xl px-6 sm:px-10 lg:px-16">
         <SectionHeading
-          index="07"
+          index="08"
           eyebrow="Professional Personality"
           title={
             <>
